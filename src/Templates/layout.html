@@ -370,27 +370,6 @@
           </div>
         </div>
         {% endif %}
-        
-        {% if session.get('empresa_activa') %}
-        <!-- 2. MENÚ DE USUARIO ACTIVO Y ROL -->
-        <div class="dropdown">
-          <button class="btn btn-sm btn-outline-secondary dropdown-toggle btn-nav-action"
-                  type="button" id="userMenuDropdown" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false"
-                  title="{{ session['usuario']['nombre'] }}">
-            <i class="fas fa-user-circle mr-1 text-muted"></i>
-            <span class="user-label-truncate">{{ session['usuario']['nombre'] }}</span>
-            {% if session.get('empresa_activa') %}
-                {% if session['usuario'].get('rol_id') == 1 %}
-                    <span class="badge badge-primary ml-1 px-1">Admin</span>
-                {% elif session['usuario'].get('rol_id') == 3 %}
-                    <span class="badge badge-warning ml-1 px-1">Alm</span>
-                {% else %}
-                    <span class="badge badge-info ml-1 px-1">Vend</span>
-                {% endif %}
-            {% endif %}
-          </button>
-      {% endif %}
-    </div>
   </nav>
 
   <!-- CONTENEDOR PRINCIPAL CON ESPACIO EN BLANCO Y MENSAJES FLASH -->
