@@ -344,10 +344,6 @@
     <span class="floating-profile-label d-none d-sm-inline-block" data-toggle="modal" data-target="#modalMiCuentaIndex">
         <i class="fas fa-user-edit mr-1"></i> Mi Cuenta / Info Personal
     </span>
-    <button type="button" id="btnCircularInfoPersonal" class="btn-circle-profile" data-toggle="modal" data-target="#modalMiCuentaIndex" title="Ver y editar mi información personal">
-        {{ (u_info.get('nombre') or session['usuario'].get('nombre') or 'U')[:1] | upper }}
-        <span class="status-dot" title="Sesión Activa"></span>
-    </button>
 </div>
 
 <!-- ====================================================================== -->
